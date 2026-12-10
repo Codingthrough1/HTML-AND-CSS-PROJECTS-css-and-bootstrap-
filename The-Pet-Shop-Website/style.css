@@ -1,0 +1,237 @@
+
+/* General Styling */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #fffaf5;
+    color: #444;
+    line-height: 1.7;
+}
+
+/* Header */
+
+header {
+    background: linear-gradient(135deg, #ffb6a3, #f8c8dc, #c9b6e4);
+    text-align: center;
+    padding: 35px 20px 25px;
+    color: #563d4c;
+}
+
+header h1 {
+    font-size: 38px;
+    margin-bottom: 5px;
+}
+
+header p {
+    font-size: 17px;
+    margin-bottom: 20px;
+}
+
+/* Navigation */
+
+nav a {
+    display: inline-block;
+    text-decoration: none;
+    color: #563d4c;
+    background-color: #ffffff;
+    padding: 10px 24px;
+    margin: 5px;
+    border-radius: 25px;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+nav a:hover {
+    background-color: #7b527b;
+    color: white;
+    transform: translateY(-3px);
+}
+
+/* Blockquote */
+
+blockquote {
+    background-color: #e6f4e9;
+    border-left: 6px solid #83b99a;
+    padding: 25px;
+    margin: 30px auto;
+    max-width: 850px;
+    border-radius: 12px;
+    text-align: center;
+    font-style: italic;
+    color: #496d57;
+    font-size: 18px;
+}
+
+blockquote footer {
+    margin-top: 10px;
+    font-weight: bold;
+    font-style: normal;
+}
+
+/* Welcome Section */
+
+.welcome {
+    text-align: center;
+    padding: 45px 20px;
+    background-color: #fff0e8;
+    margin: 20px;
+    border-radius: 18px;
+}
+
+h2 {
+    color: #a65d78;
+    font-size: 28px;
+    margin-bottom: 15px;
+}
+
+.welcome p,
+.mission p,
+.contact-section > p {
+    max-width: 700px;
+    margin: 0 auto 20px;
+}
+
+/* Buttons */
+
+.button {
+    display: inline-block;
+    text-decoration: none;
+    background-color: #d77d9d;
+    color: white;
+    padding: 12px 28px;
+    border-radius: 25px;
+    font-weight: bold;
+    margin-top: 10px;
+    transition: 0.3s;
+}
+
+.button:hover {
+    background-color: #925475;
+    transform: scale(1.05);
+}
+
+/* Products Section */
+
+.products {
+    text-align: center;
+    padding: 45px 20px;
+}
+
+.section-intro {
+    margin-bottom: 25px;
+}
+
+.product-container {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 22px;
+    max-width: 1100px;
+    margin: auto;
+}
+
+.product-card {
+    background-color: white;
+    width: 235px;
+    padding: 25px 18px;
+    border-radius: 18px;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.08);
+    transition: 0.3s;
+    border-bottom: 5px solid #f2c3d3;
+}
+
+.product-card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 8px 22px rgba(0,0,0,0.13);
+}
+
+.product-card h3,
+.contact-card h3 {
+    color: #8e5975;
+    margin: 10px 0;
+}
+
+.product-icon {
+    font-size: 48px;
+    margin-bottom: 10px;
+}
+
+/* Mission Section */
+
+.mission {
+    background-color: #eee8fa;
+    text-align: center;
+    padding: 40px 20px;
+    margin: 20px;
+    border-radius: 18px;
+}
+
+/* Contact Page */
+
+.contact-section {
+    text-align: center;
+    padding: 55px 20px;
+}
+
+.contact-container {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 25px;
+    margin: 35px auto;
+}
+
+.contact-card {
+    background-color: #f0f7f1;
+    width: 230px;
+    padding: 30px 15px;
+    border-radius: 18px;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.07);
+    transition: 0.3s;
+}
+
+.contact-card:hover {
+    transform: translateY(-7px);
+    background-color: #fce8ef;
+}
+
+/* Footer */
+
+.site-footer {
+    background-color: #72536f;
+    color: white;
+    text-align: center;
+    padding: 22px;
+    margin-top: 30px;
+}
+
+/* Mobile Responsive Design */
+
+@media (max-width: 600px) {
+
+    header h1 {
+        font-size: 29px;
+    }
+
+    h2 {
+        font-size: 23px;
+    }
+
+    blockquote {
+        margin: 20px 12px;
+        font-size: 16px;
+    }
+
+    .product-card,
+    .contact-card {
+        width: 100%;
+        max-width: 320px;
+    }
+
+}
